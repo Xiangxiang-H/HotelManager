@@ -1,0 +1,4 @@
+cmd：
+	run server mysql  (管理员模式打开
+	C:\Users\HP\Desktop\hotel manager>python manage.py runserver
+ http://127.0.0.1:8000/admin
